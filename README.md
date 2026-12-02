@@ -34,13 +34,13 @@ SegCut makes it easy to extract the exact parts of online videos you want. Selec
 ## Screenshots
 
 <p align="center">
-  <img src="./assets/screenshots/extension.webp" alt="SegCut browser extension" width="85%" />
+  <img src="./assets/screenshots/extension.png" alt="SegCut browser extension" width="85%" />
   <br />
   <em>SegCut browser extension</em>
 </p>
 
 <p align="center">
-  <img src="./assets/screenshots/segcut.webp" alt="SegCut desktop application" width="85%" />
+  <img src="./assets/screenshots/segcut.png" alt="SegCut desktop application" width="85%" />
   <br />
   <em>SegCut desktop application</em>
 </p>
@@ -58,15 +58,7 @@ cd segcut
 
 ### 2. Install the browser extension
 
-> Note: SegCut is not currently published on the Chrome Web Store. You can install it manually using Chrome's Developer mode.
-
-1. Open Google Chrome.
-2. Navigate to `chrome://extensions/`.
-3. Enable **Developer mode**.
-4. Click **Load unpacked**.
-5. Select the `apps/extension/` directory from the cloned repository.
-6. Pin SegCut to your browser toolbar.
-7. Open a supported video webpage and click the SegCut icon.
+<!--**[SegCut Extension]()**-->
 
 ### 3. Desktop application
 

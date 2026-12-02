@@ -1,9 +1,9 @@
 {
     "manifest_version": 3,
 
-    "name": "SegCut",
-    "version": "1.0",
-    "description": "Mark and cut precise video segments from any website.",
+    "name": "SegCut Extension",
+    "version": "0.1.0",
+    "description": "Mark and download precise video segments from online videos.",
 
     "permissions": ["tabs", "storage", "webRequest", "cookies"],
     "host_permissions": ["<all_urls>"],
