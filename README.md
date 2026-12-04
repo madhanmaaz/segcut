@@ -49,18 +49,11 @@ SegCut makes it easy to extract the exact parts of online videos you want. Selec
 
 ## Installation
 
-### 1. Clone the repository
+### 1. Install the browser extension
 
-```bash
-git clone https://github.com/madhanmaaz/segcut.git
-cd segcut
-```
+**[SegCut Extension](https://chromewebstore.google.com/detail/segcut-extension/ifidbnfhhgbjpbndbfahgpmnnbhjglbb)**
 
-### 2. Install the browser extension
-
-<!--**[SegCut Extension]()**-->
-
-### 3. Desktop application
+### 2. Desktop application
 
 Download the latest available desktop build from:
 
